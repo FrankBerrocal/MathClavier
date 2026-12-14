@@ -67,13 +67,6 @@ A web-based LaTeX mathematical expression composer, interactive formula calculat
 npm install
 ```
 
-### Environment Variables
-
-Copy `.env.example` to `.env` if you want to enable Google Analytics (`gtag.js`):
-
-```env
-VITE_GOOGLE_TAG=G-XXXXXXXXXX
-```
 
 ### Development
 
